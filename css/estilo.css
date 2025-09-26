@@ -1,0 +1,408 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Source Sans 3", sans-serif;
+    color: #5c5c5c;
+}
+
+.largura-maxima{
+    max-width: 1024px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+header{
+    width: 100%;
+    background-color: #00cad1;
+}
+
+.subcont-topo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.subcont-topo img{
+    width: 120px;
+}
+
+.links-topo{
+    width: 260px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.links-topo a{
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.links-topo a:hover{
+    color: #0d8488;
+}
+
+.container-banner{
+    width: 100%;
+    height: 500px;
+    background-image: url('../assets/recepcao.png');
+    background-size: cover;
+}
+
+.subcont-título{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    height: 100%;
+}
+
+h1{
+    color: #ffffff;
+    font-size: 38px;
+    font-weight: 600;
+    text-shadow: 1px 1px 1px #000000;
+}
+
+.subcont-sobre, .subcont-multi, .subcont-contato{
+    width: 100%;
+    padding-top: 40px;
+}
+
+.info-sobre, .info-multi, .info-contato{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.texto-info{
+    margin: 0 auto;
+    max-width: 600px;
+    text-align: center;
+}
+
+.texto-info p{
+    margin-top: 15px;
+}
+
+.vantagens{
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.vantagens h3{
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.vantagens ul{
+    margin-left: 40px;
+}
+
+.cards-especialidades{
+    width: 100%;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.card{
+    flex: 0 1 290px;
+    text-align: center;
+    padding-bottom: 10px;
+    box-shadow: 0px 0px 8px 2px #24242459;
+}
+
+.card img{
+    width: 100%;
+    margin-bottom: 5px;
+}
+
+.ortopedia::after{
+    content: "ORTOPEDIA";
+}
+
+.pediatria::after{
+    content: "PEDIATRIA";
+}
+
+.geriatria::after{
+    content: "GERIATRIA";
+}
+
+.botao-horarios{
+    background-color: #00cad1;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-weight: 600;
+    margin-top: 30px;
+}
+
+.botao-horarios:hover{
+    background-color: #0d8488;
+    border: 3px solid #00cad1;
+}
+
+iframe{
+    width: 100%;
+    height: 60vh;
+    margin-top: 20px;
+}
+
+footer{
+    width: 100%;
+    margin: 60px auto 0 auto;
+    padding: 20px 0;
+    text-align: center;
+    background-color: #0d8488;
+}
+
+footer p{
+    color: #ffffff;
+    margin: 15px 0;
+}
+
+footer img{
+    width: 120px;
+}
+
+@media (min-width: 320px) and (max-width: 430px){
+    .subcont-topo{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .subcont-topo img{
+        padding: 10px 0;
+    }
+
+    .links-topo{
+        width: 100%;
+        padding: 10px 0;
+        margin: 0;
+        font-size: 14px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        border-top: 1px solid #0c6e7194;
+    }
+
+    .container-banner{
+        height: 200px;
+    }
+
+    h1{
+        font-size: 26px;
+    }
+
+    .vantagens img{
+        display: none;
+    }
+
+    .cards-especialidades{
+        display: flex;
+        justify-content: center;
+        padding: 0 30px;
+    }
+
+    .card{
+        flex: 1 1 300px;
+    }
+
+    iframe{
+        height: 35vh;
+    }
+}
+
+@media (min-width: 431px) and (max-width: 768px){
+    .container-banner{
+        height: 300px;
+    }
+
+    .vantagens img{
+        display: none;
+    }
+
+    .cards-especialidades{
+        display: flex;
+        justify-content: center;
+    }
+
+    .card{
+        flex: 0 1 300px;
+    }
+
+    iframe{
+        height: 35vh;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px){
+    .container-banner{
+        height: 400px;
+    }
+
+    .cards-especialidades{
+        display: flex;
+        justify-content: space-around;
+        padding: 0 30px;
+    }
+
+    .card{
+        flex: 1 1 210px;
+    }
+
+    iframe{
+        height: 30vh;
+    }
+}
+
+/*PAGÍNA ESPECIALIDADES*/
+.especialidades{
+    width: 100%;
+    margin: 0 auto;
+    text-align: center
+}
+
+.links-especialidades{
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 20px 25px 30px 25px;
+}
+
+.links-especialidades a{
+    color: #000000;
+    text-decoration: none;
+    font-size: 18px;
+    border-bottom: 2px solid #00cad1;
+}
+
+.links-especialidades a:hover{
+    color: #0d8488;
+}
+
+.especialidades h1{
+    color: #5c5c5c;
+    text-shadow: none;
+    font-weight: 700;
+    font-size: 26px;
+}
+
+.tabela{
+    width: 100%;
+    height: 230px;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.container-imagem{
+    width: 420px;
+    height: 100%;
+    background-size: cover;
+}
+
+.tabela-ortopedia{
+    background-image: url('../assets/ortopedia.png');
+}
+
+.tabela-pediatria{
+    background-image: url('../assets/pediatra2.png');
+}
+
+.tabela-geriatria{
+    background-image: url('../assets/geriatra.png');
+}
+
+.tabela-psicologia{
+    background-image: url('../assets/psicologo.png');
+}
+
+.tabela-fisioterapia{
+    background-image: url('../assets/fisioterapia.png');
+}
+
+.container-imagem img{
+    height: 100%;
+}
+
+tr{
+    width: 100%;
+}
+
+th{
+    background-color: #00cad1;
+    color: #ffffff;
+    padding: 10px 0;
+    text-align: left;
+    padding: 10px 10px;
+}
+
+td{
+    text-align: left;
+    padding: 0 10px;
+}
+
+tr:nth-child(odd){
+    background-color: #c5c5c5;
+}
+
+tr:nth-child(even){
+    background-color: #e6e6e6;
+}
+
+.texto-especialidades{
+    margin: 0 auto;
+    max-width: 600px;
+    padding-top: 30px;
+}
+
+.texto-especialidades p{
+    margin-top: 10px;
+}
+
+@media (min-width: 320px) and (max-width: 768px){
+    .container-imagem{
+        display: none;
+    }
+
+    .tabela{
+    height: auto;
+}
+
+    td{
+        padding: 10px 10px;
+    }
+}
+
+@media (min-width: 431px) and (max-width: 768px){
+    
+}
+
+@media (min-width: 769px) and (max-width: 1024px){
+    
+}
